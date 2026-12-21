@@ -461,7 +461,11 @@ http://scriptandstream.nhely.hu/freesweet.php?ch=2313
 http://scriptandstream.nhely.hu/freesweet.php?ch=3408
 
 #EXTINF:-1 group-title="Film",Netes TV
-https://streams.vcmdiawe.com/95.128.120.26/eyJhbGciOiJIUzI1NiJ9.eyJhbGxvd0g1TGl2ZVByb3h5Ijp0cnVlLCJvcmlnaW4iOiIqIiwicHJvdG9jb2wiOiJobHMiLCJsb3dMYXRlbmN5IjpmYWxzZSwic2VydmVyIjoiaHR0cHM6Ly9uZ3MtZWRnZWhscy05NS0xMjgtMTIwLTI2LmRkaXRzY2RuLmNvbSIsInRva2VuSWQiOiJNU3d3TVRreVpUSmhZaTB5WkRFeUxUUmpNbVl0T1dJM09DMHlNRE5tTkdZNVltTTRNalFzTVN3MVpqZ3dOemd4WVN3NE5qUXdNQ3hJTkVKR1lrOXpabEpXZEZCdFluTk5PVzVETm5oNlZsVXlNbWM5Iiwic3RyZWFtSWQiOiJlMWE1YmM0Ni0yNmIwLTQyYTQtYThkMy0zMDZlZWIzZDI5NWMiLCJ0eXBlIjoidmlldyIsImNJZCI6ImFuNmo2ZHNvNzFnamhpbHgiLCJzSWQiOiJmbjZlbTU0c3Nncnh1ODJ3N2EzODI2MDRnZDV4M20wNTEyNTFhczEyZTJqcmtiNzIyNTUxMWQ4OXN0N3lwajRrIiwiYXVkIjoidmlld2VyIiwiaXNzIjoiZG9jbGVyLnN0cmVhbWluZy5zdHJlYW1jb250cm9sbGVyIiwiaWF0IjoxNzk2OTYyODcxLCJleHAiOjE3OTcwNDkyNzF9.31yk_wJ7XHyOobtGyY92mQ8Sqse16CaTbipPWZnzNlQ/index.m3u8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:mimetype=application/x-mpegURL
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 http://scriptandstream.nhely.hu/scripts/ok.ru.php?id=4742600793632
 #EXTINF:-1 group-title="Film",Classics Tv
 http://s01.diazol.hu:9150/live.m3u8
