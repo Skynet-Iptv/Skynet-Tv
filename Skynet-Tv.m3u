@@ -635,6 +635,10 @@ http://104.143.4.5:2080/funroads.m3u8
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar" tvg-logo="https://i.imgur.com/FqFxog1.png" group-title="Sport",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
 
+#EXTINF:-1 group-title="Zene",Musicplus
+http://gosathu.nhely.hu/tv/proxy.php?url=https%3A%2F%2Fwww.musicplustv.hu%2Fmusicplus-hls.php%3Ff%3Dlive.m3u8
+#EXTINF:-1 group-title="Zene",Disco tv
+http://gosathu.nhely.hu/tv/proxy.php?url=https%3A%2F%2Fiptv02.eurocable.co.hu%3A15400%2FECS-DISCOTVHD%2Findex.m3u8
 #EXTINF:-1 group-title="Zene",Oxygen Music (1080p)
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 group-title="Zene",Trimedio TV
